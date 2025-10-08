@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES6",                 
+    "experimentalDecorators": true,  
+    "emitDecoratorMetadata": true,   
+    "module": "ES6",                 
+    "outDir": "./dist"               
+  }
+}
